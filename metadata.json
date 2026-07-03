@@ -1,0 +1,6 @@
+{
+  "name": "AccessAble",
+  "description": "Asisten aksesibilitas pintar untuk membantu aktivitas sehari-hari penyandang disabilitas secara offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
